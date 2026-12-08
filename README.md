@@ -1,5 +1,5 @@
-[Photo Residency & Grant Deadlines.html](https://github.com/user-attachments/files/35997302/Photo.Residency.Grant.Deadlines.html)
-# opportunities<!DOCTYPE html>
+[Photo Residency & Grant Deadlines.html](https://github.com/user-attachments/files/36010339/Photo.Residency.Grant.Deadlines.html)
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
